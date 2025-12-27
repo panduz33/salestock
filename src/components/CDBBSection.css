@@ -1,0 +1,141 @@
+.cdbb-section {
+  padding: 50px 0;
+  background-color: #fff;
+}
+
+.cdbb-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  background: linear-gradient(135deg, #FFF5F7 0%, #FFE5EC 100%);
+  border-radius: 12px;
+  padding: 40px 60px;
+}
+
+.cdbb-content {
+  flex: 1;
+}
+
+.cdbb-content h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #8B1538;
+  margin: 0 0 15px 0;
+}
+
+.cdbb-content p {
+  font-size: 16px;
+  color: #333;
+  margin: 0 0 20px 0;
+  line-height: 1.6;
+}
+
+.cdbb-link {
+  color: #8B1538;
+  text-decoration: underline;
+  font-size: 16px;
+  font-weight: 600;
+  transition: opacity 0.3s;
+}
+
+.cdbb-link:hover {
+  opacity: 0.8;
+}
+
+.cdbb-image {
+  flex-shrink: 0;
+  width: 250px;
+  height: 250px;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(139, 21, 56, 0.2);
+}
+
+.cdbb-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.cdbb-image:hover img {
+  transform: scale(1.05);
+}
+
+/* Tablet View */
+@media (max-width: 1024px) {
+  .cdbb-container {
+    padding: 35px 50px;
+    gap: 50px;
+  }
+
+  .cdbb-content h2 {
+    font-size: 28px;
+  }
+
+  .cdbb-image {
+    width: 220px;
+    height: 220px;
+  }
+}
+
+/* Mobile View */
+@media (max-width: 768px) {
+  .cdbb-section {
+    padding: 30px 0;
+  }
+
+  .cdbb-container {
+    flex-direction: column;
+    padding: 25px;
+    gap: 25px;
+  }
+
+  .cdbb-content {
+    text-align: center;
+  }
+
+  .cdbb-content h2 {
+    font-size: 22px;
+    margin: 0 0 12px 0;
+  }
+
+  .cdbb-content p {
+    font-size: 14px;
+    margin: 0 0 18px 0;
+  }
+
+  .cdbb-link {
+    font-size: 14px;
+  }
+
+  .cdbb-image {
+    width: 180px;
+    height: 180px;
+    margin: 0 auto;
+  }
+}
+
+/* Small Mobile View */
+@media (max-width: 480px) {
+  .cdbb-container {
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .cdbb-content h2 {
+    font-size: 20px;
+  }
+
+  .cdbb-content p {
+    font-size: 13px;
+  }
+
+  .cdbb-image {
+    width: 150px;
+    height: 150px;
+  }
+}

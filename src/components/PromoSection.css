@@ -1,0 +1,161 @@
+.promo-section {
+  padding: 50px 0;
+  background-color: #fff;
+}
+
+.promo-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.promo-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.promo-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+
+.promo-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  min-height: 250px;
+  position: relative;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.promo-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.6) 100%);
+  transition: opacity 0.3s;
+}
+
+.promo-card:hover .promo-overlay {
+  background: linear-gradient(135deg, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0.7) 100%);
+}
+
+.promo-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.promo-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.promo-content h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 10px 0;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.promo-content p {
+  font-size: 15px;
+  font-weight: 600;
+  color: #fff;
+  margin: 0;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Tablet View */
+@media (max-width: 1024px) {
+  .promo-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+
+  .promo-card {
+    min-height: 220px;
+  }
+
+  .promo-content h3 {
+    font-size: 20px;
+  }
+
+  .promo-content p {
+    font-size: 14px;
+  }
+}
+
+/* Mobile View */
+@media (max-width: 768px) {
+  .promo-section {
+    padding: 30px 0;
+  }
+
+  .promo-container {
+    padding: 0 15px;
+  }
+
+  .promo-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .promo-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .promo-card {
+    min-height: 180px;
+    padding: 25px 15px;
+  }
+
+  .promo-content h3 {
+    font-size: 18px;
+  }
+
+  .promo-content p {
+    font-size: 13px;
+  }
+}
+
+/* Small Mobile View */
+@media (max-width: 480px) {
+  .promo-title {
+    font-size: 20px;
+  }
+
+  .promo-grid {
+    gap: 10px;
+  }
+
+  .promo-card {
+    min-height: 150px;
+    padding: 20px 12px;
+  }
+
+  .promo-content h3 {
+    font-size: 16px;
+    margin: 0 0 8px 0;
+  }
+
+  .promo-content p {
+    font-size: 12px;
+  }
+}
